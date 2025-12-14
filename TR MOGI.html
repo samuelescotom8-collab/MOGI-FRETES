@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mogi Fretes - Entregas Rápidas</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f5f5f5; }
+        header { background: linear-gradient(135deg, #0066cc 0%, #004399 100%); color: white; padding: 20px; text-align: center; }
+        .logo { font-size: 28px; font-weight: bold; }
+        .phone { margin-top: 10px; font-size: 18px; }
+        .banner { background: linear-gradient(135deg, #004399 0%, #0066cc 100%); color: white; padding: 60px 20px; text-align: center; }
+        .banner h1 { font-size: 48px; margin-bottom: 20px; }
+        .banner p { font-size: 20px; margin-bottom: 30px; }
+        .cta-buttons { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+        .btn { padding: 15px 30px; font-size: 16px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; text-decoration: none; }
+        .btn-primary { background: #ff6600; color: white; }
+        .btn-primary:hover { background: #e55a00; }
+        .btn-secondary { background: white; color: #0066cc; border: 2px solid #0066cc; }
+        .btn-secondary:hover { background: #0066cc; color: white; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        section { padding: 60px 20px; }
+        .section-title { font-size: 32px; color: #0066cc; text-align: center; margin-bottom: 40px; font-weight: bold; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .feature-card { background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .feature-icon { font-size: 40px; margin-bottom: 15px; }
+        .feature-card h3 { color: #0066cc; margin-bottom: 10px; }
+        .pricing-section { background: white; }
+        .pricing-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .pricing-table th { background: #0066cc; color: white; padding: 20px; text-align: left; font-weight: bold; }
+        .pricing-table td { padding: 18px 20px; border-bottom: 1px solid #e0e0e0; }
+        .price-highlight { color: #ff6600; font-weight: bold; font-size: 18px; }
+        .form-section { background: white; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; color: #0066cc; }
+        input, textarea, select { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-family: inherit; }
+        textarea { min-height: 120px; }
+        .form-container { max-width: 600px; margin: 0 auto; }
+        .success-message { display: none; background: #28a745; color: white; padding: 15px; border-radius: 5px; margin-bottom: 20px; text-align: center; }
+        footer { background: #0066cc; color: white; text-align: center; padding: 30px 20px; margin-top: 40px; }
+        .whatsapp-btn { position: fixed; bottom: 20px; right: 20px; width: 60px; height: 60px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 30px; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 100; }
+        .whatsapp-btn:hover { transform: scale(1.1); }
+        @media (max-width: 768px) { .banner h1 { font-size: 32px; } .cta-buttons { flex-direction: column; } .btn { width: 100%; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">🚚 MOGI FRETES</div>
+        <div class="phone">☎️ (19) 99448-8372</div>
+    </header>
+
+    <section class="banner">
+        <h1>FRETES RÁPIDOS EM MOGI MIRIM</h1>
+        <p>Entregas Confiáveis, Coletas Seguras e Transporte Garantido</p>
+        <div class="cta-buttons">
+            <button class="btn btn-primary" onclick="document.getElementById('form').scrollIntoView({behavior: 'smooth'})">SOLICITAR ORÇAMENTO</button>
+            <a href="https://wa.me/5519994488372?text=Olá!%20Gostaria%20de%20informações%20sobre%20fretes." class="btn btn-secondary">FALAR NO WHATSAPP</a>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">🎯 NOSSOS SERVIÇOS</h2>
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🏍️</div>
+                <h3>Motoboy Rápido</h3>
+                <p>Coletas e entregas rápidas na cidade.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚐</div>
+                <h3>Fiorino/Utilitário</h3>
+                <p>Transporte de cargas maiores.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>Caminhão Leve</h3>
+                <p>Para grandes volumes e fretes comerciais.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✅</div>
+                <h3>100% Seguro</h3>
+                <p>Rastreamento em tempo real.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⏱️</div>
+                <h3>Entrega Mesma Hora</h3>
+                <p>Serviço express para urgentes.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Preços Competitivos</h3>
+                <p>Orçamentos sem compromisso.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-section container">
+        <h2 class="section-title">💰 TABELA DE PREÇOS</h2>
+        <table class="pricing-table">
+            <thead>
+                <tr>
+                    <th>Destino</th>
+                    <th>Tipo de Carga</th>
+                    <th>Valor</th>
+                    <th>Prazo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Mogi Guaçu</strong></td>
+                    <td>Até Fiorino</td>
+                    <td class="price-highlight">R$ 85,00</td>
+                    <td>Mesma hora</td>
+                </tr>
+                <tr>
+                    <td><strong>Mogi Guaçu</strong></td>
+                    <td>Caminhão Leve</td>
+                    <td class="price-highlight">R$ 150,00</td>
+                    <td>Mesma hora</td>
+                </tr>
+                <tr>
+                    <td><strong>Distrito/Rural</strong></td>
+                    <td>Qualquer veículo</td>
+                    <td class="price-highlight">+R$ 50,00</td>
+                    <td>Agendado</td>
+                </tr>
+                <tr>
+                    <td><strong>Cidades Próximas</strong></td>
+                    <td>Sob consulta</td>
+                    <td class="price-highlight">A combinar</td>
+                    <td>Solicitação</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="form-section" id="form">
+        <div class="container form-container">
+            <h2 class="section-title">📋 SOLICITAR ORÇAMENTO</h2>
+            <div class="success-message" id="successMsg">✅ Sucesso! Seus dados foram enviados ao WhatsApp!</div>
+            <form id="quotationForm">
+                <div class="form-group">
+                    <label for="name">Nome Completo *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefone/WhatsApp *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(19) 9XXXX-XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="company">Empresa</label>
+                    <input type="text" id="company" name="company">
+                </div>
+                <div class="form-group">
+                    <label for="address">Endereço Coleta *</label>
+                    <input type="text" id="address" name="address" required>
+                </div>
+                <div class="form-group">
+                    <label for="destination">Endereço Destino *</label>
+                    <input type="text" id="destination" name="destination" required>
+                </div>
+                <div class="form-group">
+                    <label>Veículo *</label>
+                    <select name="vehicle" required>
+                        <option value="">Selecione...</option>
+                        <option value="motoboy">🏍️ Motoboy</option>
+                        <option value="fiorino">🚐 Fiorino</option>
+                        <option value="caminhao">🚚 Caminhão Leve</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="weight">Peso da Carga *</label>
+                    <input type="text" id="weight" name="weight" placeholder="Ex: 50kg" required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Descrição *</label>
+                    <textarea id="description" name="description" placeholder="Descreva a carga..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px;">GERAR ORÇAMENTO</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>🚚 MOGI FRETES</strong> - Transportadora de Confiança</p>
+        <p>Entregas | Coletas | Fretes | Serviços Express</p>
+        <p>📍 Mogi Mirim - SP | 📞 (19) 99448-8372</p>
+    </footer>
+
+    <a href="https://wa.me/5519994488372?text=Olá!%20Gostaria%20de%20solicitar%20um%20frete." class="whatsapp-btn" title="WhatsApp">💬</a>
+
+    <script>
+        document.getElementById('quotationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                company: document.getElementById('company').value,
+                address: document.getElementById('address').value,
+                destination: document.getElementById('destination').value,
+                vehicle: document.querySelector('[name="vehicle"]').value,
+                weight: document.getElementById('weight').value,
+                description: document.getElementById('description').value,
+                timestamp: new Date().toLocaleString('pt-BR')
+            };
+            document.getElementById('successMsg').style.display = 'block';
+            this.reset();
+            const msg = `Olá! Recebi uma solicitação:\n\nNome: ${formData.name}\nTelefone: ${formData.phone}\nEmpresa: ${formData.company}\nOrigem: ${formData.address}\nDestino: ${formData.destination}\nVeículo: ${formData.vehicle}\nPeso: ${formData.weight}\nDescrição: ${formData.description}\nHorário: ${formData.timestamp}`;
+            window.open(`https://wa.me/5519994488372?text=${encodeURIComponent(msg)}`, '_blank');
+            setTimeout(() => { document.getElementById('successMsg').style.display = 'none'; }, 5000);
+        });
+    </script>
+</body>
+</html>
